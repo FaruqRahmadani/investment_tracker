@@ -1,0 +1,14 @@
+port: 3000
+portfolio_csv_path: ./data/portfolio.csv
+cache_path: ./data/nav_cache.json
+portfolio_positions_path: ./data/portfolio_positions.json
+
+update_mode: portfolio
+update_every_minutes: 360
+run_on_start: true
+
+bibit_limit: 100
+max_pages: 0
+
+portfolio_concurrency: 5
+per_fund_timeout_seconds: 15
